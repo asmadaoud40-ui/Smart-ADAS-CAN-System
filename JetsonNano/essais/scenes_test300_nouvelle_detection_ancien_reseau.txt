@@ -1,0 +1,4 @@
+300 scenes, 45.3 ms par image (detection + reseau)
+Panneaux du projet proche :   79   trouves  64.6 %   lus  62.0 %
+Panneaux du projet loin   :  214   trouves   3.7 %   lus   3.7 %
+Fausses alertes : 5 sur le fond de rue, 1 sur un panneau d'une autre classe (0.020 par image)

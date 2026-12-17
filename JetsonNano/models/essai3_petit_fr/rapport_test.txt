@@ -1,0 +1,69 @@
+=== Jeu de test officiel GTSRB (12630 images) ===
+Precision globale (sans seuil) : 99.41 %
+
+classe   images  rappel   (part lue correctement)
+20           60  100.00 %
+30          720  100.00 %
+50          750   99.87 %
+60          450   99.11 %
+70          660   99.39 %
+80          630   99.84 %
+100         450  100.00 %
+120         450   99.78 %
+FIN         210   97.62 %
+STOP        270  100.00 %
+CEDEZ       720   99.58 %
+INTERDIT      360  100.00 %
+VIRAGE_GAUCHE       60  100.00 %
+VIRAGE_DROITE       90  100.00 %
+DOUBLE_VIRAGE       90   92.22 %
+PIETONS       60   50.00 %
+ECOLE       150  100.00 %
+DANGER     2340   99.74 %
+OBLIG_DROITE      210  100.00 %
+OBLIG_GAUCHE      120  100.00 %
+OBLIG_TOUT_DROIT      390   99.23 %
+OBLIG_TOUT_DROIT_DROITE      120  100.00 %
+OBLIG_TOUT_DROIT_GAUCHE       60  100.00 %
+CONTOURNER_DROITE      690   99.71 %
+CONTOURNER_GAUCHE       90   98.89 %
+GIRATOIRE       90   96.67 %
+AUTRE      2340   99.87 %
+
+Erreurs critiques (une vitesse lue a la place d'une autre) : 6 sur 4170
+Avec un seuil de confiance de 0.80 : 97.92 % des images acceptees, 99.89 % justes parmi elles, 1 erreurs critiques acceptees
+
+=== Photos francaises Panoramax, jamais vues (13027 decoupes) ===
+Precision globale (sans seuil) : 97.47 %
+
+classe   images  rappel   (part lue correctement)
+20           75   93.33 %
+30           77   94.81 %
+50           70   91.43 %
+60           29  100.00 %
+70           76   93.42 %
+80           83   95.18 %
+90           77   94.81 %
+100           4  100.00 %
+110          74   97.30 %
+FIN         238   96.64 %
+STOP         70   94.29 %
+CEDEZ        76   94.74 %
+INTERDIT       78   96.15 %
+VIRAGE_GAUCHE       40   95.00 %
+VIRAGE_DROITE       55  100.00 %
+DOUBLE_VIRAGE       54  100.00 %
+PIETONS       56   92.86 %
+ECOLE        62   95.16 %
+DANGER      920   98.26 %
+OBLIG_DROITE      103   99.03 %
+OBLIG_GAUCHE       99   97.98 %
+OBLIG_TOUT_DROIT       68  100.00 %
+OBLIG_TOUT_DROIT_DROITE       16   87.50 %
+OBLIG_TOUT_DROIT_GAUCHE       33   90.91 %
+CONTOURNER_DROITE       84   95.24 %
+CONTOURNER_GAUCHE       31   96.77 %
+AUTRE     10379   97.67 %
+
+Erreurs critiques (une vitesse lue a la place d'une autre) : 9 sur 565
+Avec un seuil de confiance de 0.80 : 93.59 % des images acceptees, 99.13 % justes parmi elles, 3 erreurs critiques acceptees

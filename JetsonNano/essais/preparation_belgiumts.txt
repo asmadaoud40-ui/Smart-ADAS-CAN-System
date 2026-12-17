@@ -1,0 +1,21 @@
+Training : 4185 photos, 3020 decoupes en 21 s -> cache_56_Training.npz
+  STOP                          43  detectees  76.7 %
+  CEDEZ                        231  detectees  87.9 %
+  INTERDIT                     375  detectees  64.8 %
+  DOUBLE_VIRAGE                 29  detectees  75.9 %
+  ECOLE                        157  detectees  81.5 %
+  DANGER                       540  detectees  77.0 %
+  OBLIG_TOUT_DROIT              46  detectees  89.1 %
+  OBLIG_TOUT_DROIT_DROITE       18  detectees  66.7 %
+  GIRATOIRE                     98  detectees  81.6 %
+  AUTRE                       2648  detectees  69.6 %
+Testing : 1932 photos, 1467 decoupes en 10 s -> cache_56_Testing.npz
+  STOP                          45  detectees  75.6 %
+  CEDEZ                        163  detectees  91.4 %
+  INTERDIT                      61  detectees  70.5 %
+  DOUBLE_VIRAGE                  9  detectees 100.0 %
+  ECOLE                         90  detectees  78.9 %
+  DANGER                       454  detectees  72.0 %
+  OBLIG_TOUT_DROIT               9  detectees  66.7 %
+  GIRATOIRE                     31  detectees  87.1 %
+  AUTRE                       1070  detectees  74.9 %

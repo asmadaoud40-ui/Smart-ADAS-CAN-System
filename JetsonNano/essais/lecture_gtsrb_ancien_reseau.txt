@@ -1,0 +1,30 @@
+classe                   photos           lue       refusee     confondue
+20                           60        100.0%          0.0%          0.0%
+30                          720         97.4%          2.6%          0.0%
+50                          750         88.9%         11.1%          0.0%
+60                          450         86.4%         13.1%          0.4%
+70                          660         88.2%         11.5%          0.3%
+80                          630         87.6%         12.1%          0.3%
+100                         450         82.4%         17.6%          0.0%
+120                         450         62.2%         37.3%          0.4%
+FIN                         210         52.4%         47.1%          0.5%
+STOP                        270         88.1%         11.5%          0.4%
+CEDEZ                       720         78.1%         21.7%          0.3%
+INTERDIT                    360         81.1%         18.9%          0.0%
+VIRAGE_GAUCHE                60         50.0%         43.3%          6.7%
+VIRAGE_DROITE                90         80.0%         17.8%          2.2%
+DOUBLE_VIRAGE                90         51.1%         37.8%         11.1%
+PIETONS                      60         50.0%         48.3%          1.7%
+ECOLE                       150         96.7%          3.3%          0.0%
+DANGER                     2340         82.4%         17.4%          0.1%
+OBLIG_DROITE                210         87.1%         12.9%          0.0%
+OBLIG_GAUCHE                120         93.3%          5.8%          0.8%
+OBLIG_TOUT_DROIT            390         78.7%         21.3%          0.0%
+OBLIG_TOUT_DROIT_DROITE     120         73.3%         25.8%          0.8%
+OBLIG_TOUT_DROIT_GAUCHE      60         96.7%          3.3%          0.0%
+CONTOURNER_DROITE           690         62.8%         36.2%          1.0%
+CONTOURNER_GAUCHE            90         96.7%          3.3%          0.0%
+GIRATOIRE                    90         83.3%         16.7%          0.0%
+TOTAL                     10290         81.6%         18.0%          0.4%
+Panneaux hors projet : 2340 photos, fausses alertes 1.20 %
+Confusions les plus frequentes : DOUBLE_VIRAGE lu DANGER (10), CONTOURNER_DROITE lu INTERDIT (7), VIRAGE_GAUCHE lu DANGER (4), 70 lu INTERDIT (2), 120 lu INTERDIT (2), DANGER lu DOUBLE_VIRAGE (2), CEDEZ lu DANGER (2), VIRAGE_DROITE lu INTERDIT (2)

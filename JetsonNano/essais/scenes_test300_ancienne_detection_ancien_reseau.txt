@@ -1,0 +1,5 @@
+reglage : CROISSANCE=0;OUVERTURES=() | CROISSANCE 0 OUVERTURES () PLAGES_FAIBLES ((0, 35, 15), (12, 255, 255)) TAILLE_MIN 24
+300 scenes, 35.8 ms par image (detection + reseau)
+Panneaux du projet proche :   79   trouves  65.8 %   lus  64.6 %
+Panneaux du projet loin   :  214   trouves   3.3 %   lus   3.3 %
+Fausses alertes : 2 sur le fond de rue, 1 sur un panneau d'une autre classe (0.010 par image)

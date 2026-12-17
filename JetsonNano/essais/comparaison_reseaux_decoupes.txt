@@ -1,0 +1,27 @@
+
+=== GTSRB test : 12630 decoupes dont 10290 panneaux ===
+reseau                                                     precision       lus  lus>=0.8    faux   crit.
+models/essai3_petit_fr/panneaux_cnn.onnx                      99.41%    99.31%    97.96%       0       1
+models/essai5_petit_fr_be_scenes/panneaux_cnn.onnx            99.48%    99.36%    97.22%       0       1
+models/essai6_petit_30_epoques/panneaux_cnn.onnx              99.33%    99.18%    97.08%       0       2
+models/essai7_petit_autre25/panneaux_cnn.onnx                 99.45%    99.33%    96.63%       0       2
+models/essai8_petit_autre25_30_epoques/panneaux_cnn.onnx      99.33%    99.17%    96.64%       0       3
+models/essai9_petit_autre10/panneaux_cnn.onnx                 99.63%    99.54%    97.09%       0       1
+
+=== France (Panoramax val) : 13917 decoupes dont 2824 panneaux ===
+reseau                                                     precision       lus  lus>=0.8    faux   crit.
+models/essai3_petit_fr/panneaux_cnn.onnx                      97.33%    96.67%    93.27%      82       1
+models/essai5_petit_fr_be_scenes/panneaux_cnn.onnx            96.72%    96.53%    91.89%     151       1
+models/essai6_petit_30_epoques/panneaux_cnn.onnx              96.84%    96.53%    92.25%     125       0
+models/essai7_petit_autre25/panneaux_cnn.onnx                 98.47%    94.83%    89.27%      22       1
+models/essai8_petit_autre25_30_epoques/panneaux_cnn.onnx      98.58%    95.04%    89.52%      22       1
+models/essai9_petit_autre10/panneaux_cnn.onnx                 98.14%    96.07%    90.72%      49       0
+
+=== Belgique (BelgiumTSC test) : 1467 decoupes dont 666 panneaux ===
+reseau                                                     precision       lus  lus>=0.8    faux   crit.
+models/essai3_petit_fr/panneaux_cnn.onnx                      95.57%    96.85%    91.14%       3       0
+models/essai5_petit_fr_be_scenes/panneaux_cnn.onnx            98.70%    98.35%    96.85%       0       0
+models/essai6_petit_30_epoques/panneaux_cnn.onnx              99.39%    99.40%    97.75%       0       0
+models/essai7_petit_autre25/panneaux_cnn.onnx                 99.32%    98.80%    95.20%       1       0
+models/essai8_petit_autre25_30_epoques/panneaux_cnn.onnx      99.45%    98.80%    95.65%       0       0
+models/essai9_petit_autre10/panneaux_cnn.onnx                 99.18%    98.50%    96.25%       0       0

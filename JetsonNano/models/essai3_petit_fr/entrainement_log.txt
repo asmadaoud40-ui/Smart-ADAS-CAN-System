@@ -1,0 +1,118 @@
+﻿Calcul sur : NVIDIA GeForce RTX 3050 6GB Laptop GPU
+GTSRB charge : 26640 images d'entrainement, 12630 de test (0 s)
+Panneaux dessines ajoutes : 4100
+Photos francaises : 45194 pour l'entrainement, 5029 pour la validation
+Entrainement : {'100': 1147, '110': 987, '120': 1140, '20': 715, '30': 1932, '50': 1933, '60': 1200, '70': 1736, '80': 1712, '90': 969, 'AUTRE': 42872, 'CEDEZ': 1583, 'CONTOURNER_DROITE': 1546, 'CONTOURNER_GAUCHE': 270, 'DANGER': 7778, 'DOUBLE_VIRAGE': 459, 'ECOLE': 525, 'FIN': 1244, 'GIRATOIRE': 210, 'INTERDIT': 927, 'OBLIG_DROITE': 804, 'OBLIG_GAUCHE': 668, 'OBLIG_TOUT_DROIT': 889, 'OBLIG_TOUT_DROIT_DROITE': 306, 'OBLIG_TOUT_DROIT_GAUCHE': 204, 'PIETONS': 341, 'STOP': 1039, 'VIRAGE_DROITE': 368, 'VIRAGE_GAUCHE': 280}
+Reseau petit : 1474813 parametres
+epoque  1  perte 1.773  entrainement 53.90 %  validation 72.00 %  validation FR 64.41 %  (23 s)
+epoque  2  perte 0.789  entrainement 88.80 %  validation 89.94 %  validation FR 77.73 %  (23 s)
+epoque  3  perte 0.639  entrainement 93.85 %  validation 93.71 %  validation FR 80.02 %  (23 s)
+epoque  4  perte 0.585  entrainement 95.38 %  validation 94.89 %  validation FR 88.86 %  (23 s)
+epoque  5  perte 0.558  entrainement 96.26 %  validation 95.56 %  validation FR 87.45 %  (23 s)
+epoque  6  perte 0.535  entrainement 96.91 %  validation 95.97 %  validation FR 92.68 %  (23 s)
+epoque  7  perte 0.519  entrainement 97.32 %  validation 96.10 %  validation FR 89.72 %  (23 s)
+epoque  8  perte 0.498  entrainement 97.69 %  validation 95.68 %  validation FR 89.68 %  (23 s)
+epoque  9  perte 0.484  entrainement 98.05 %  validation 97.49 %  validation FR 93.64 %  (23 s)
+epoque 10  perte 0.469  entrainement 98.36 %  validation 96.25 %  validation FR 93.82 %  (24 s)
+epoque 11  perte 0.461  entrainement 98.49 %  validation 98.41 %  validation FR 93.02 %  (24 s)
+epoque 12  perte 0.456  entrainement 98.56 %  validation 96.70 %  validation FR 93.04 %  (24 s)
+epoque 13  perte 0.447  entrainement 98.77 %  validation 97.11 %  validation FR 95.31 %  (24 s)
+epoque 14  perte 0.445  entrainement 98.77 %  validation 98.19 %  validation FR 95.88 %  (23 s)
+epoque 15  perte 0.440  entrainement 98.97 %  validation 98.79 %  validation FR 95.45 %  (23 s)
+epoque 16  perte 0.433  entrainement 99.08 %  validation 97.81 %  validation FR 95.03 %  (24 s)
+epoque 17  perte 0.432  entrainement 99.07 %  validation 98.22 %  validation FR 94.31 %  (23 s)
+epoque 18  perte 0.427  entrainement 99.20 %  validation 97.43 %  validation FR 95.15 %  (23 s)
+epoque 19  perte 0.426  entrainement 99.19 %  validation 98.22 %  validation FR 95.74 %  (23 s)
+epoque 20  perte 0.424  entrainement 99.21 %  validation 98.89 %  validation FR 95.55 %  (23 s)
+epoque 21  perte 0.419  entrainement 99.35 %  validation 98.73 %  validation FR 95.17 %  (23 s)
+epoque 22  perte 0.417  entrainement 99.32 %  validation 98.83 %  validation FR 94.71 %  (23 s)
+epoque 23  perte 0.413  entrainement 99.38 %  validation 97.90 %  validation FR 96.84 %  (23 s)
+epoque 24  perte 0.410  entrainement 99.46 %  validation 98.03 %  validation FR 96.50 %  (23 s)
+epoque 25  perte 0.407  entrainement 99.46 %  validation 98.54 %  validation FR 96.28 %  (25 s)
+epoque 26  perte 0.405  entrainement 99.50 %  validation 98.54 %  validation FR 96.48 %  (25 s)
+epoque 27  perte 0.403  entrainement 99.57 %  validation 98.51 %  validation FR 96.66 %  (25 s)
+epoque 28  perte 0.400  entrainement 99.56 %  validation 99.08 %  validation FR 96.90 %  (24 s)
+epoque 29  perte 0.397  entrainement 99.64 %  validation 99.05 %  validation FR 96.62 %  (24 s)
+epoque 30  perte 0.395  entrainement 99.65 %  validation 99.30 %  validation FR 97.00 %  (23 s)
+epoque 31  perte 0.395  entrainement 99.66 %  validation 99.33 %  validation FR 97.30 %  (23 s)
+epoque 32  perte 0.392  entrainement 99.68 %  validation 99.05 %  validation FR 97.24 %  (23 s)
+epoque 33  perte 0.391  entrainement 99.71 %  validation 99.30 %  validation FR 97.08 %  (23 s)
+epoque 34  perte 0.389  entrainement 99.72 %  validation 99.17 %  validation FR 97.14 %  (23 s)
+epoque 35  perte 0.389  entrainement 99.73 %  validation 99.37 %  validation FR 97.26 %  (23 s)
+epoque 36  perte 0.387  entrainement 99.75 %  validation 99.46 %  validation FR 97.18 %  (23 s)
+epoque 37  perte 0.387  entrainement 99.78 %  validation 99.27 %  validation FR 97.36 %  (23 s)
+epoque 38  perte 0.387  entrainement 99.77 %  validation 99.40 %  validation FR 97.34 %  (23 s)
+epoque 39  perte 0.386  entrainement 99.79 %  validation 99.30 %  validation FR 97.36 %  (23 s)
+epoque 40  perte 0.386  entrainement 99.78 %  validation 99.33 %  validation FR 97.40 %  (23 s)
+
+=== Jeu de test officiel GTSRB (12630 images) ===
+Precision globale (sans seuil) : 99.41 %
+
+classe   images  rappel   (part lue correctement)
+20           60  100.00 %
+30          720  100.00 %
+50          750   99.87 %
+60          450   99.11 %
+70          660   99.39 %
+80          630   99.84 %
+100         450  100.00 %
+120         450   99.78 %
+FIN         210   97.62 %
+STOP        270  100.00 %
+CEDEZ       720   99.58 %
+INTERDIT      360  100.00 %
+VIRAGE_GAUCHE       60  100.00 %
+VIRAGE_DROITE       90  100.00 %
+DOUBLE_VIRAGE       90   92.22 %
+PIETONS       60   50.00 %
+ECOLE       150  100.00 %
+DANGER     2340   99.74 %
+OBLIG_DROITE      210  100.00 %
+OBLIG_GAUCHE      120  100.00 %
+OBLIG_TOUT_DROIT      390   99.23 %
+OBLIG_TOUT_DROIT_DROITE      120  100.00 %
+OBLIG_TOUT_DROIT_GAUCHE       60  100.00 %
+CONTOURNER_DROITE      690   99.71 %
+CONTOURNER_GAUCHE       90   98.89 %
+GIRATOIRE       90   96.67 %
+AUTRE      2340   99.87 %
+
+Erreurs critiques (une vitesse lue a la place d'une autre) : 6 sur 4170
+Avec un seuil de confiance de 0.80 : 97.92 % des images acceptees, 99.89 % justes parmi elles, 1 erreurs critiques acceptees
+
+=== Photos francaises Panoramax, jamais vues (13027 decoupes) ===
+Precision globale (sans seuil) : 97.47 %
+
+classe   images  rappel   (part lue correctement)
+20           75   93.33 %
+30           77   94.81 %
+50           70   91.43 %
+60           29  100.00 %
+70           76   93.42 %
+80           83   95.18 %
+90           77   94.81 %
+100           4  100.00 %
+110          74   97.30 %
+FIN         238   96.64 %
+STOP         70   94.29 %
+CEDEZ        76   94.74 %
+INTERDIT       78   96.15 %
+VIRAGE_GAUCHE       40   95.00 %
+VIRAGE_DROITE       55  100.00 %
+DOUBLE_VIRAGE       54  100.00 %
+PIETONS       56   92.86 %
+ECOLE        62   95.16 %
+DANGER      920   98.26 %
+OBLIG_DROITE      103   99.03 %
+OBLIG_GAUCHE       99   97.98 %
+OBLIG_TOUT_DROIT       68  100.00 %
+OBLIG_TOUT_DROIT_DROITE       16   87.50 %
+OBLIG_TOUT_DROIT_GAUCHE       33   90.91 %
+CONTOURNER_DROITE       84   95.24 %
+CONTOURNER_GAUCHE       31   96.77 %
+AUTRE     10379   97.67 %
+
+Erreurs critiques (une vitesse lue a la place d'une autre) : 9 sur 565
+Avec un seuil de confiance de 0.80 : 93.59 % des images acceptees, 99.13 % justes parmi elles, 3 erreurs critiques acceptees
+
+ONNX ecrit : panneaux_cnn.onnx (5.9 Mo). Ecart OpenCV / PyTorch : 3.81e-06

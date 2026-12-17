@@ -1,0 +1,86 @@
+=== Jeu de test officiel GTSRB (12630 images) ===
+Precision globale (sans seuil) : 99.63 %
+
+classe   images  rappel   (part lue correctement)
+20           60  100.00 %
+30          720  100.00 %
+50          750   99.73 %
+60          450   99.56 %
+70          660   99.24 %
+80          630   99.05 %
+100         450   99.78 %
+120         450   99.33 %
+FIN         210   99.05 %
+STOP        270  100.00 %
+CEDEZ       720   99.58 %
+INTERDIT      360  100.00 %
+VIRAGE_GAUCHE       60  100.00 %
+VIRAGE_DROITE       90  100.00 %
+DOUBLE_VIRAGE       90   97.78 %
+PIETONS       60  100.00 %
+ECOLE       150  100.00 %
+DANGER     2340   99.62 %
+OBLIG_DROITE      210  100.00 %
+OBLIG_GAUCHE      120  100.00 %
+OBLIG_TOUT_DROIT      390  100.00 %
+OBLIG_TOUT_DROIT_DROITE      120  100.00 %
+OBLIG_TOUT_DROIT_GAUCHE       60  100.00 %
+CONTOURNER_DROITE      690   98.84 %
+CONTOURNER_GAUCHE       90   98.89 %
+GIRATOIRE       90   96.67 %
+AUTRE      2340  100.00 %
+
+Erreurs critiques (une vitesse lue a la place d'une autre) : 11 sur 4170
+Avec un seuil de confiance de 0.80 : 97.47 % des images acceptees, 99.95 % justes parmi elles, 1 erreurs critiques acceptees
+
+=== Photos francaises Panoramax, jamais vues (13917 decoupes) ===
+Precision globale (sans seuil) : 98.13 %
+
+classe   images  rappel   (part lue correctement)
+20           76   90.79 %
+30           80   82.50 %
+50           75   92.00 %
+60           29  100.00 %
+70           76   96.05 %
+80           85  100.00 %
+90           77   97.40 %
+100           4  100.00 %
+110          78   94.87 %
+FIN         238   97.06 %
+STOP         74   91.89 %
+CEDEZ        79   93.67 %
+INTERDIT       81   92.59 %
+VIRAGE_GAUCHE       44   97.73 %
+VIRAGE_DROITE       59   94.92 %
+DOUBLE_VIRAGE       68   97.06 %
+PIETONS       65   95.38 %
+ECOLE        69   95.65 %
+DANGER     1026   97.47 %
+OBLIG_DROITE      103  100.00 %
+OBLIG_GAUCHE      100   98.00 %
+OBLIG_TOUT_DROIT       69   98.55 %
+OBLIG_TOUT_DROIT_DROITE       16   87.50 %
+OBLIG_TOUT_DROIT_GAUCHE       35   97.14 %
+CONTOURNER_DROITE       84   94.05 %
+CONTOURNER_GAUCHE       34   94.12 %
+AUTRE     11093   98.66 %
+
+Erreurs critiques (une vitesse lue a la place d'une autre) : 7 sur 580
+Avec un seuil de confiance de 0.80 : 94.12 % des images acceptees, 99.45 % justes parmi elles, 0 erreurs critiques acceptees
+
+=== Photos belges BelgiumTSC Testing, jamais vues (1467 decoupes) ===
+Precision globale (sans seuil) : 99.18 %
+
+classe   images  rappel   (part lue correctement)
+STOP         34   97.06 %
+CEDEZ       149   99.33 %
+INTERDIT       43  100.00 %
+DOUBLE_VIRAGE        9  100.00 %
+ECOLE        71  100.00 %
+DANGER      327   97.55 %
+OBLIG_TOUT_DROIT        6  100.00 %
+GIRATOIRE       27  100.00 %
+AUTRE       801   99.75 %
+
+Erreurs critiques (une vitesse lue a la place d'une autre) : 0 sur 0
+Avec un seuil de confiance de 0.80 : 96.11 % des images acceptees, 99.93 % justes parmi elles, 0 erreurs critiques acceptees

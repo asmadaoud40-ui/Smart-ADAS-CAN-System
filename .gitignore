@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log
+*.tmp
+
+# Credentials
+.env
+.env.*
+wifi_identifiants.h
+
+# Operating system
+Thumbs.db
+.DS_Store

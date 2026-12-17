@@ -1,0 +1,13 @@
+Detection + lecture, detection finale (croissance 2 + ouverture 0,25), seuil de confiance 0,80.
+Commandes : python tools\test_detection_gtsrb.py --lecture [--jeu fr] --reseau models\<essai>\panneaux_cnn.onnx
+Mesure du 07/12/2026. Totaux seulement (le detail par classe se refait avec la commande).
+
+jeu                          reseau                  lue     refusee  confondue  fausses alertes hors projet
+GTSRB test (10 290 / 2 340)  essai3_petit_fr         81.6 %  18.0 %   0.4 %      1.20 %
+GTSRB test (10 290 / 2 340)  essai9_petit_autre10    80.8 %  19.0 %   0.2 %      1.20 %
+France (4 088 / 9 796)       essai3_petit_fr         65.5 %  34.0 %   0.5 %      1.21 %
+France (4 088 / 9 796)       essai9_petit_autre10    63.7 %  36.1 %   0.2 %      0.79 %
+
+Confusions les plus frequentes, essai9 :
+  GTSRB  : DOUBLE_VIRAGE lu DANGER (9), 70 lu INTERDIT (2), OBLIG_TOUT_DROIT lu INTERDIT (2)
+  France : CEDEZ lu DANGER (3), STOP lu INTERDIT (2)
